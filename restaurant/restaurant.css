@@ -1,0 +1,148 @@
+/* ||reset */
+
+/* ||general setting */
+html{
+    scroll-behavior: smooth;
+}
+
+/* nav */
+
+nav {
+    background-color:#2B2420 ;
+    
+}
+
+.navbar .navbar-brand:any-link {
+    color: #b5651d;
+}
+.navbar .navbar-brand:hover {
+    color:#864a14;
+}
+
+.navbar  .nav-link {
+    color: white;
+}
+
+.navbar .nav-item .nav-link[aria-current="page"]{
+    color: #b5651d;
+}
+
+.navbar  .nav-link:hover {
+    color:#b5651d;
+}
+.navbar  .nav-link:active {
+    color:#864a14;
+}
+
+/* sec */
+
+section {
+    min-height: 100vh;
+   
+}
+
+/* hero */
+
+.hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5),rgba(0, 0, 0, 0.5)), url(images/pexels-kemalcanfilm-37322902.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+.hero a:any-link {
+    border:none;
+    background-color:#b5651d;
+    transition: transform 0.5s;
+}
+
+.hero a:hover,
+.hero a:focus {
+    
+    background-color:#5E7F3A;
+    transform: scale(105%);
+}
+
+.hero .row .btn:active {
+    
+    background-color:#4c692e;
+}
+
+/* menu */
+
+.menu {
+     background-color: #fbf6ee;
+}
+
+.prix {
+    color: #b5651d;
+}
+
+.menu h2 {
+    color: #5E7F3A;
+}
+
+.a-propos h2 {
+    color: #b5651d;
+}
+
+/* A propos */
+
+
+
+/* contact */
+.contact  {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5),rgba(0, 0, 0, 0.5)) , url(images/apple\ tart\ desser2.jpg);
+    background-size: cover;
+    background-position: center;
+    
+}
+
+.contact h2 {
+    color:#b5651d;
+}
+
+.contact .form {
+    background-color: #fbf6ee;
+}
+
+.form button {
+    border-color: #b5651d;
+    color: #b5651d;
+}
+
+.form button:hover,
+ .form button:focus{
+    background-color: #b5651d;
+    border-color: #b5651d;
+    color:white;
+}
+
+form .form .btn:active {
+    border-color:#864a14;
+    
+}
+
+/* footer */
+
+footer {
+    height: 10vh;
+    background-color: #2B2420;
+    color: white;
+}
+
+footer a:any-link {
+    color: #5E7F3A;
+    
+}
+
+footer a:hover {
+    color:#b5651d;
+    
+}
+footer a:active {
+    color:#864a14;
+    
+}
+
+
+    

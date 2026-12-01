@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Table de Maïa</title>
+    <link rel="stylesheet" href="restaurant.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <script src="https://kit.fontawesome.com/ba547c7596.js" crossorigin="anonymous"></script>
+
+</head>
+<body>
+
+    <header class="sticky-top ">
+
+      
+    <nav class="navbar navbar-expand-lg py-3 " data-bs-theme="dark">
+        <div class="container ">
+                <a class="navbar-brand  " href="#">La Table de Maïa</a>
+                <button class="navbar-toggler " type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" >
+                <span class="navbar-toggler-icon  "></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end " id="navbarNav">
+                <ul class="navbar-nav gap-lg-3 ">
+                    <li class="nav-item ">
+                    <a class="nav-link active " aria-current="page" href="#accueil">Accueil</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link " href="#menu">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link  " href="#a-propos">A propos</a>
+                    </li>
+                    <li class="nav-item ">
+                    <a class="nav-link " href="#contact">Contact</a>
+                    </li>
+                </ul>
+                </div>
+        </div>
+    </nav>
+        </header>
+
+        <main>
+
+            <section class="container-fluid  text-center d-flex flex-column  justify-content-center align-items-center hero " id="hero">
+                <div class="row justify-content-center align-items-center">
+                    <div class="col col-md-8 text-light">
+                        <h1 class="display-4 fw-semibold mb-3" >La Table de Maïa</h1>
+                        <h2 class="display-6 mb-3">Une cuisine de saison, généreuse et faite maison</h2>
+                        <a class="btn btn-primary hero-btn" href="#contact" role="button">Réserver une table</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="container-fluid d-flex flex-column justify-content-center py-5 menu" id="menu">
+                <div class="container mb-5">
+                    <h2 class=" display-6 mb-3 fw-semibold">Notre carte</h2>
+                    <p class="mb-4">Trois créations signatures, préparées à la commande</p>
+                </div>
+                <div class="container">
+                    <div class="row row-cols-1  row-cols-md-2 row-cols-lg-3 g-4 ">
+                        <div class="col ">
+                            <div class="card h-100 shadow-sm">
+                                <div class="ratio ratio-1x1">
+                                    <img src="images/pumpkin soup.jpg" class="card-img-top  objet-fit-cover" alt="...">
+                                </div>
+                                <div class="card-body d-flex flex-column ">
+                                    <h5 class="card-title">Velouté de potiron rôti</h5>
+                                    <p class="card-text">Potiron rôti au four, crème légère, éclats de noisettes grillées et filet d'huile d'olive</p>
+                                    <p class="prix mt-auto fs-5 fw-semibold">5000 fr</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col justify-self-center">
+                            <div class="card h-100 shadow-sm">
+                                <div class="ratio ratio-1x1">
+                                    <img src="images/roast chicken mashed potatoes.jpg" class="card-img-top  objet-fit-cover" alt="...">
+                                </div>
+                                <div class="card-body d-flex flex-column mt-auto">
+                                    <h5 class="card-title">Poulet fermier aux herbes, purée maison</h5>
+                                    <p class="card-text">Cuisse de poulet fermier rôtie au thym et à l'ail, purée de pommes de terre onctueuse et jus corsé.</p>
+                                    <p class="prix mt-auto fs-5 fw-semibold">12000 fr</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <div class="card h-100 shadow-sm">
+                                <div class="ratio ratio-1x1">
+                                    <img src="images/apple tart desser.jpg" class="card-img-top  objet-fit-cover" alt="...">
+                                </div>
+                                <div class="card-body d-flex flex-column mt-auto">
+                                    <h5 class="card-title">Tarte fine aux pommes caramélisées</h5>
+                                    <p class="card-text">Pâte feuilletée croustillante, pommes caramélisées au beurre salé et boule de glace vanille.</p>
+                                    <p class="prix mt-auto fs-5 fw-semibold">7000 fr</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="container d-flex flex-column justify-content-center align-items-center a-propos " id="a-propos">
+
+                
+                    <div class="row row-cols-1 row-cols-md-2 align-items-center">
+                        <div class="col ">
+                            <h2 class="display-6 mb-3 fw-semibold">Notre histoire</h2>
+                            <p >
+                                La Table de Maïa est née en 2014 d'une 
+                                envie simple : partager la cuisine de famille avec ceux qui ont 
+                                envie de bien manger. Maïa, notre cheffe, a grandi entre les marchés 
+                                et les cuisines de sa grand-mère. Elle y a appris que le secret d'un
+                                bon plat tient d'abord à la qualité des produits.
+                            </p>
+
+                            <p >Chaque semaine, nous travaillons avec des producteurs
+                                de la région pour composer une carte qui change au rythme des saisons. 
+                                Ici, tout est fait maison, du pain aux desserts.
+                            </p>
+                        </div>
+
+                        <div class="col">
+                            <img src="images/pexels-tahaasamett-7627408.jpg" class="img-fluid rounded-2" alt="">
+                        </div>
+                    </div>
+
+            </section>
+
+            <section class="container-fluid d-flex flex-column justify-content-center gap-5 contact" id="contact">
+                <div class="container d-flex flex-column justify-content-center gap-5 ">
+                <div class="row row-cols-1 row-cols-lg-2 align-items-center">
+                    <div class="col-12 col-lg-7  ">
+                        <h2 class="display-6 mb-3 fw-semibold">Venez nous rencontrer</h2>
+                        <p class="text-light">Une question ou une réservation ? Écrivez-nous ou passez</p>
+                    </div>
+
+                    <div class="col-12 col-lg-5">
+                        <div class="row my-4 justify-content-center border border-1 border- rounded-2 p-3 shadow-sm form">
+                            <div >
+                                <form action="https://httpbin.org/post" method="post">
+                                    <div class="mb-3">
+                                        <label for="nom" class="form-label">Nom</label>
+                                        <input type="text" class="form-control" name="nom" id="nom" placeholder="Daniel" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="email" class="form-label">Email</label>
+                                        <input type="email" class="form-control" name="email" id="email" placeholder="name@example.com" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="messag" class="form-label">Message</label>
+                                        <textarea class="form-control" name="messag" id="messag" rows="3" required></textarea>
+                                    </div>
+                                    <div class="mb-3">
+                                        <button class="btn btn-outline" type="submit">envoyer</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="container ">
+                <div class="row row-cols-1 row-cols-sm-2 justify-content-between align-items-center">
+                    <div class="col col-sm-5">
+                        <p>&copy; 2026 La Table de Maïa. Tous droits réservés.</p>
+                    </div>
+                    <div class="col col-sm-5 ">
+                        <ul class="list-unstyled d-flex gap-1 justify-content-sm-end ">
+                            <li class="fs-1"><a href="#"><i class="fa-brands fa-square-whatsapp"></i></a></li>
+                            <li class="fs-1"><a href="#"><i class="fa-brands fa-square-instagram"></i></a></li>
+                            <li class="fs-1"><a href="#"><i class="fa-brands fa-square-facebook"></i></a></li>
+                            
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>

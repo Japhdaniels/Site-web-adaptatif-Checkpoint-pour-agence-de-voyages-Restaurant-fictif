@@ -1,0 +1,36 @@
+.container-fluid {
+    height: 100%;
+    background-color: #c5671a8e;
+
+}
+
+.restaurant {
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("restaurant/images/pexels-tahaasamett-7627408.jpg");
+    background-size: cover;
+    background-position: center;
+
+}
+
+
+.agence-de-voyage {
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("/agence-de-voyage/image/Marrakech\ medina\,\ Jemaa\ el-Fnaa.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+a:any-link {
+    text-decoration: none;
+    color: white;
+    background-color: #D9622B;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+a:hover {
+    color: white;
+    background-color: #883d1b;
+    transform: scale(1.05);
+}

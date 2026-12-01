@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cap Évasion</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <script src="https://kit.fontawesome.com/ba547c7596.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="voyage.css">
+</head>
+
+<body>
+    <header class="fixed-top">
+        <nav class="navbar navbar-expand-lg ">
+            <div class="container-fluid">
+                <a class="navbar-brand fs-3 fw-semibold" href="#">
+                    <img src="image/logo.png" alt="Logo" width="30" height="24" class="d-inline-block align-text-center">
+                    Cap Évasion
+                </a>
+                <button class="navbar-toggler border-light" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <i class="fa-solid fa-bars text-light"></i>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end " id="navbarNav">
+                    <ul class="navbar-nav text-center gap-3">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#accueil">Accueil</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#destination">Destination</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#visites-guidees">Visites guidées</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link " href="#contact">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class=" section hero d-flex flex-column justify-content-center align-items-center " id="hero">
+            <div class="container text-center  ">
+                <div class="row justify-content-center">
+                    <div class="col col-md-7 ">
+                        <h1 class="display-2 fw-semibold mb-4 ">Voyagez autrement, vivez l'essentiel</h1>
+                        <h2 class="display-6 mb-3 text-light">Des séjours sur mesure, des guides passionnés et des
+                            souvenirs qui durent</h2>
+                        <a href="#contact" class="btn btn-primary">Nous contacter</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section destination d-flex flex-column align-items-center justify-content-center my-4" id="destination">
+            <div class="container my-3">
+                <h2 class="display-6 fw-semibold my-4">Nos destinations coup de cœur</h2>
+                <p class="mb-3">Trois idées d'évasion pour vous inspirer.</p>
+            </div>
+            <div class="container my-5">
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+                    <div class="col">
+                        <div class="card h-100">
+                            <div class="ratio ratio-1x1">
+                                <img src="image/Marrakech medina, Jemaa el-Fnaa.jpg" class="card-img-top object-fit-cover"
+                                    alt="Marrakech, Maroc">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Marrakech, Maroc</h5>
+                                <p class="card-text">
+                                    Perdez-vous dans les souks colorés, savourez un thé à la menthe sur
+                                    une terrasse et partez à la découverte des palais et des jardins de la ville rouge.
+                                </p>
+                                <a href="#" class="btn btn-primary mt-auto">En savoir plus</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100">
+                            <div class=" ratio ratio-1x1">
+                                <img src="image/Santorini Oia blue domes.jpg" class="card-img-top object-fit-cover"
+                                    alt="Santorin, Grèce">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Santorin, Grèce</h5>
+                                <p class="card-text">Maisons blanches, coupoles bleues et couchers de soleil mythiques
+                                    sur la mer Égée. L'île idéale pour une parenthèse romantique.
+                                </p>
+                                <a href="#" class="btn btn-primary mt-auto">En savoir plus</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col">
+                        <div class="card h-100">
+                            <div class=" ratio ratio-1x1">
+                                <img src="image/Zanzibar beach turquoise water.jpg" class="card-img-top object-fit-cover"
+                                    alt="Zanzibar, Tanzanie">
+                            </div>
+                            <div class="card-body d-flex flex-column">
+                                <h5 class="card-title">Zanzibar, Tanzanie</h5>
+                                <p class="card-text">Sable blanc, eaux turquoise et plongée dans les récifs. Entre
+                                    plages paradisiaques et ruelles épicées de Stone Town, l'île a tout pour séduire.
+                                </p>
+                                <a href="#" class="btn btn-primary mt-auto">En savoir plus</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section visite d-flex flex-column align-items-center justify-content-center" id="visites-guidees">
+            <div class="container">
+                <div class="row row-cols-1 row-cols-lg-2">
+                    <div class="col align-self-center">
+                        <h2 class="display-6 fw-semibold mb-4">Nos formules de visites guidées</h2>
+                        <p class="mb-5">
+                            Choisissez le rythme qui vous ressemble,
+                            nos guides locaux s'occupent du reste.
+                        </p>
+                    </div>
+                    <div class="col">
+                        <div class="accordion" id="visites">
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#visite1" aria-expanded="true" aria-controls="visite1">
+                                        Escapade week-end (2 à 3 jours)
+                                    </button>
+                                </h2>
+                                <div id="visite1" class="accordion-collapse collapse show" data-bs-parent="#visites">
+                                    <div class="accordion-body">
+                                        <p>
+                                            Idéale pour une courte pause. Vous découvrez les incontournables d'une ville
+                                            avec un guide francophone, sans vous soucier de l'organisation.
+                                        </p>
+                                        <p>
+                                            hébergement en hôtel 3 étoiles, petit-déjeuner, visite guidée d'une
+                                            demi-journée, transferts aéroport
+                                        </p>
+                                        <a href="#">Voir les détails</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#visite2" aria-expanded="false" aria-controls="visite2">
+                                        Séjour découverte (5 à 7 jours)
+                                    </button>
+                                </h2>
+                                <div id="visite2" class="accordion-collapse collapse" data-bs-parent="#visites">
+                                    <div class="accordion-body">
+                                        <p>
+                                            Un équilibre entre visites culturelles et temps libre. Votre guide vous fait
+                                            découvrir les lieux emblématiques, la gastronomie locale et quelques
+                                            adresses secrètes.
+                                        </p>
+                                        <p>
+                                            hébergement 4 étoiles, demi-pension, 3 visites guidées, une activité au
+                                            choix, transferts
+                                        </p>
+                                        <a href="#">Voir les détails</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#visite3" aria-expanded="false" aria-controls="visite3">
+                                        Circuit aventure (10 à 12 jours)
+                                    </button>
+                                </h2>
+                                <div id="visite3" class="accordion-collapse collapse" data-bs-parent="#visites">
+                                    <div class="accordion-body">
+                                        <p>
+                                            Pour les voyageurs qui aiment bouger. Randonnées, nuits chez l'habitant,
+                                            rencontres avec les habitants et paysages hors des sentiers battus, en petit
+                                            groupe de 12 personnes maximum.
+                                        </p>
+                                        <p>
+                                            hébergements variés, pension complète, guide accompagnateur, transport sur
+                                            place, matériel de randonnée
+                                        </p>
+                                        <a href="#">Voir les détails</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item">
+                                <h2 class="accordion-header">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#visite4" aria-expanded="false" aria-controls="visite4">
+                                        Voyage sur mesure (durée libre)
+                                    </button>
+                                </h2>
+                                <div id="visite4" class="accordion-collapse collapse" data-bs-parent="#visites">
+                                    <div class="accordion-body">
+                                        <p>
+                                            Vous nous dites vos envies, votre budget et vos dates, et nous construisons
+                                            un itinéraire unique, avec un conseiller dédié pendant tout le séjour.
+                                        </p>
+                                        <p>
+                                            étude personnalisée, réservation de tous les services, assistance
+                                        </p>
+                                        <a href="#">Voir les détails</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact d-flex flex-column align-items-center justify-content-center" id="contact">
+            <div class="container">
+                <div class="row row-cols-1 row-cols-lg-2">
+                    <div class="col align-self-center">
+                        <h2 class="display-6 fw-semibold mb-4">Parlons de votre prochain voyage</h2>
+                        <p class="mb-5 text-light">Dites-nous où vous rêvez d'aller, nous vous répondons sous 24 heures.</p>
+                    </div>
+                    <div class="col border bg-light rounded shadow-sm p-5">
+                        <form action="https://httpbin.org/post" method="post">
+                            <div class="mb-3">
+                                <label for="nom" class="form-label">Nom</label>
+                                <input type="text" class="form-control" name="nom" id="nom" placeholder="Daniel" required>
+
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label">Email</label>
+                                <input type="email" class="form-control" name="email" id="email" placeholder="daniel@exemple.com"
+                                    required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="destinations" class="form-label">Destinations</label>
+                                <select class="form-select" aria-label="Desfault select example" name="destinations"
+                                    id="destinations">
+                                    <option selected>Selectionnez une destination </option>
+                                    <option value="marrakech-maroc">Marrakech, Maroc</option>
+                                    <option value="santorin-grece">Santorin, Grèce</option>
+                                    <option value="zanzibar-tanzanie">Zanzibar, Tanzanie</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea class="form-control" name="message" id="message" rows="3"></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary">envoyer</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class=" py-5">
+        <div class="container ">
+            <div class="row row-cols-1 row-cols-sm-2 align-items-center">
+                <div class="col">
+                    <p>&copy;2026 Cap Évasion. Tous droits réservés.</p>
+                </div>
+                <div class="col">
+                    <ul class="d-flex justify-content-end list-unstyled gap-2">
+                        <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+                        <li><a href="#"><i class="fa-brands fa-square-instagram"></i></a></li>
+                        <li><a href="#"><i class="fa-brands fa-pinterest"></i></a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>

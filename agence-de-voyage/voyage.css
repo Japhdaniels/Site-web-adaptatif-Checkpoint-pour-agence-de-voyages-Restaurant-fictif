@@ -1,0 +1,126 @@
+/* Général setting */
+
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+   min-height:100vh;
+}
+
+/* hearder */
+
+header {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.navbar .navbar-toggler {
+    transition: all 0.2;
+}
+
+.navbar .navbar-toggler:hover {
+    transform: scale(105%);
+}
+
+
+.navbar-brand:any-link {
+    color: #1BB0C8;
+}
+
+.nav-item a:any-link {
+    color: white;
+}
+
+
+.nav-item a:hover,
+.nav-item a:focus{
+    color: #D9622B;
+}
+
+.nav-item a:any-link[aria-current="page"] {
+    color: #D9622B;
+}
+
+section h2 {
+    color: #D9622B;
+}
+/* hero */
+
+.hero {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5),rgba(0, 0, 0, 0.418)), url(image/hero-image.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h1 {
+    color: #D9622B;
+}
+
+.btn {
+    background-color: #D9622B;
+    border:none;
+    transition: transform 0.1s;
+}
+
+.btn:hover {
+    background-color: #883d1b;
+    border:none;
+    transform: scale(103%);
+}
+
+.section .btn:active {
+    background-color: #773617;
+    border:none;
+    transform: scale(103%);
+}
+
+/* visite */
+.visite {
+    background-color: #E8F4F8;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #1E3A9E;
+    color:white;
+    
+}
+
+.accordion a:any-link,
+footer a:any-link {
+    text-decoration: none;
+    color: #D9622B;
+}
+
+.accordion a:hover,
+.accordion a:focus,
+footer a:hover,
+footer a:focus{
+    
+    color:#883d1b;
+}
+
+.accordion a:hover{
+    
+    color:#883d1b;
+}
+
+/* contact */
+
+.contact {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.767),rgba(0, 0, 0, 0.418)), url(image/contimg.jpg) ;
+    background-size: cover;
+    background-position: center;
+}
+
+.contact h2 {
+    color: white;
+}
+
+footer {
+    color: white;
+    background-color:#1E3A9E;
+}
+
+footer li {
+    font-size: 2rem;
+}
